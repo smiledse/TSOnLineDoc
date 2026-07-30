@@ -23,10 +23,30 @@ using var _ = CCO.Permissions.GrantIdentity(Aras.Server.Security.Identity.GetByN
 ![alt text](/Assets/images/image.png)
 <br/>
 > 在 `SavedSearch` 中，清空该类型的所有项目
+
+### 页签按钮隐藏
+``` javascript
+var tabbar = parent.relationships.relTabbar;
+// 页签ID
+tabbar.selectTab("7D0BFB118CCE4B31B16129BEAD45C7E5");
+var ifrm = parent.relationships.iframesCollection["7D0BFB118CCE4B31B16129BEAD45C7E5"];
+var btn = ifrm.contentWindow.document.querySelector("button[data-id='itemview.relationshipcommandbar.addrow']");
+if(!btn){
+    // 重新执行，未找到是页签还没有加载完毕
+    setTimeout(aa(), 100);
+}
+// 新增
+ifrm.contentWindow.document.querySelector("button[data-id='itemview.relationshipcommandbar.addrow']").style.display = 'none'
+// 删除
+ifrm.contentWindow.document.querySelector("button[data-id='itemview.relationshipscommandbar.default.deleterow']").style.display = 'none'
+```
+
 ## 代码问题
 ### SQL 查询
 建议使用 `innovator.[表名]` 而非 `[数据库].innovator.[表名]`，
 如`PLM.innovator`会限制数据库，在备份库查询时使用的会是主库而非测试库数据。 
+
+
 
 ## NOPI相关问题
 ### Boldweight 未定义
