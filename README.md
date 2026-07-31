@@ -34,6 +34,7 @@ var btn = ifrm.contentWindow.document.querySelector("button[data-id='itemview.re
 if(!btn){
     // 重新执行，未找到是页签还没有加载完毕
     setTimeout(aa(), 100);
+    return;
 }
 // 新增
 ifrm.contentWindow.document.querySelector("button[data-id='itemview.relationshipcommandbar.addrow']").style.display = 'none'
