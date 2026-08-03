@@ -1,0 +1,26 @@
+update innovator.CommandBarButton set LABEL_ZC=N'搜索', LABEL_ZT=N'搜索', TOOLTIP_TEMPLATE_ZC=N'执行搜索', TOOLTIP_TEMPLATE_ZT=N'執行搜索' where id='C81F2E39731D44E79A63A6DE9EC9FB92';
+update innovator.CommandBarButton set LABEL_ZC=N'停止搜索', LABEL_ZT=N'停止搜索', TOOLTIP_TEMPLATE_ZC=N'停止搜索', TOOLTIP_TEMPLATE_ZT=N'停止搜索' where id='BA0548D3408341BA88AC505E10B8FC52';
+update innovator.CommandBarButton set LABEL_ZC=N'字段显示', LABEL_ZT=N'字段顯示', TOOLTIP_TEMPLATE_ZC=N'字段显示', TOOLTIP_TEMPLATE_ZT=N'字段顯示' where id='688F037526F64B07B18713AF534535CF';
+update innovator.CommandBarMenuCheckbox set LABEL_ZC=N'默认', LABEL_ZT=N'默認' where id='7D7D68FED92D48ECA0C30627BF9F9069';
+update innovator.CommandBarMenuCheckbox set LABEL_ZC=N'标准', LABEL_ZT=N'標準' where id='F5EE046ECE784011ABDDB6CA4550B03E';
+update innovator.CommandBarMenuButton set LABEL_ZC=N'保存新布局...', LABEL_ZT=N'保存新佈局...' where id='60AC03DF50B14535B8074309866417DB';
+update innovator.CommandBarMenuButton set LABEL_ZC=N'更新默认布局', LABEL_ZT=N'更新默認佈局' where id='BB330BBE493942498D95861D644BC33E';
+update innovator.CommandBarMenuButton set LABEL_ZC=N'删除布局', LABEL_ZT=N'刪除佈局' where id='52DA934B73A1422DB975C2F103AC21E2';
+update innovator.CommandBarMenu set LABEL_ZC=N'显示配置', LABEL_ZT=N'顯示配置', TOOLTIP_TEMPLATE_ZC=N'显示配置', TOOLTIP_TEMPLATE_ZT=N'顯示配置' where id='046C49B7515646D99BC9FED71D7373C2';
+
+update innovator.CommandBarButton set LABEL_ZC=N'刷新页面', LABEL_ZT=N'刷新頁面', TOOLTIP_TEMPLATE_ZC=N'刷新页面', TOOLTIP_TEMPLATE_ZT=N'刷新頁面' where id='68F5045A40444C4F9DBEE835143F1A34';
+update innovator.CommandBarButton set LABEL_ZC=N'状态推动', LABEL_ZT=N'狀態推動', TOOLTIP_TEMPLATE_ZC=N'状态推动', TOOLTIP_TEMPLATE_ZT=N'狀態推動' where id='D67FA3F0CA0C4AFFBCB8FD25A4A29DF6';
+update innovator.CommandBarMenu set LABEL_ZC=N'关联导览', LABEL_ZT=N'關聯導覽', TOOLTIP_TEMPLATE_ZC=N'关联导览', TOOLTIP_TEMPLATE_ZT=N'關聯導覽' where id='5E72720279C1491583EDD59C17052FB8';
+update innovator.CommandBarMenu set LABEL_ZC=N'报表', LABEL_ZT=N'報表', TOOLTIP_TEMPLATE_ZC=N'报表', TOOLTIP_TEMPLATE_ZT=N'報表' where id='0F7DA70E60DB4002BDF0ADA41DFA19F5';
+
+update innovator.CommandBarMenuButton set LABEL_ZC=N'将当前页面设置为登录视图', LABEL_ZT=N'將當前頁面設置爲登錄視圖'where id='7D5AF9321B494B468258623FB90F0D99';
+update innovator.CommandBarButton set LABEL_ZC=N'选择', LABEL_ZT=N'選擇', TOOLTIP_TEMPLATE_ZC=N'选择 {0}', TOOLTIP_TEMPLATE_ZT=N'選擇 {0}' where id='8714B16971324A4D80BFC5BFA9226802';
+update innovator.CommandBarButton set LABEL_ZC=N'建立', LABEL_ZT=N'建立', TOOLTIP_TEMPLATE_ZC=N'建立 {0}', TOOLTIP_TEMPLATE_ZT=N'建立 {0}' where id='DF4267FECEF34F0FBAD516055901ECEE';
+update innovator.CommandBarButton set LABEL_ZC=N'新增行', LABEL_ZT=N'新增行', TOOLTIP_TEMPLATE_ZC=N'选择 {0}', TOOLTIP_TEMPLATE_ZT=N'選擇 {0}' where id='6111E66F4BA24AEF8748104DE9FEE21E';
+update innovator.CommandBarButton set LABEL_ZC=N'删除行', LABEL_ZT=N'删除行', TOOLTIP_TEMPLATE_ZC=N'移除 {0}', TOOLTIP_TEMPLATE_ZT=N'移除 {0}' where id='576683694BE44291B7E1C4713B2297FF';
+update innovator.CommandBarButton set LABEL_ZC=N'搜索', LABEL_ZT=N'搜索', TOOLTIP_TEMPLATE_ZC=N'执行搜索', TOOLTIP_TEMPLATE_ZT=N'執行搜索' where id='859ECF5AEDFD4E62AA911B0B53A72065';
+update innovator.CommandBarButton set LABEL_ZC=N'停止搜索', LABEL_ZT=N'停止搜索', TOOLTIP_TEMPLATE_ZC=N'停止搜索', TOOLTIP_TEMPLATE_ZT=N'停止搜索' where id='60A6006FAFDC49AB85C662927DA4FCB6';
+update innovator.CommandBarButton set LABEL_ZC=N'清除搜索条件', LABEL_ZT=N'清除搜索條件', TOOLTIP_TEMPLATE_ZC=N'清除搜索条件', TOOLTIP_TEMPLATE_ZT=N'清除搜索條件' where id='89FA83AECA9441A5920BC93F9D6729FA';
+update innovator.CommandBarMenu set LABEL_ZC=N'显示设置', LABEL_ZT=N'顯示設置', TOOLTIP_TEMPLATE_ZC=N'显示设置', TOOLTIP_TEMPLATE_ZT=N'顯示設置' where id='E84855F29B0448908433022DFC71DA71';
+update innovator.CommandBarMenu set LABEL_ZC=N'创建新版本', LABEL_ZT=N'創建新版本', TOOLTIP_TEMPLATE_ZC=N'创建新版本', TOOLTIP_TEMPLATE_ZT=N'創建新版本' where id='0244ADA541194440AD3AF256706C5143';
+update innovator.CommandBarMenu set LABEL_ZC=N'版本', LABEL_ZT=N'版本', TOOLTIP_TEMPLATE_ZC=N'版本', TOOLTIP_TEMPLATE_ZT=N'版本' where id='CD1142BD3F954162AF4E720E44DA24BC';

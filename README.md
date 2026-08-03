@@ -19,6 +19,12 @@ using(CCO.Permissions.GrantIdentity(Aras.Server.Security.Identity.GetByName("Ara
 using var _ = CCO.Permissions.GrantIdentity(Aras.Server.Security.Identity.GetByName("Aras PLM"));
 ```
 
+### 缺失翻译
+<a href="./Assets/commandbar.zip" download="导入翻译包.zip" target="_blank">📦 导入翻译包.zip</a>
+<br/>
+<a href="./Assets/sql执行.txt" download="Sql执行.txt" target="_blank">📦 Sql执行.txt</a>
+
+
 ### 方法 `cui_common_runsearch_click` 执行失败
 ![alt text](/Assets/images/image.png)
 <br/>
